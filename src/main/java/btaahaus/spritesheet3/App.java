@@ -30,6 +30,7 @@ public class App extends GameApplication {
                 getClass().getResource("/assets/textures/dude.png")
         );
         Texture rocket = FXGL.texture("rocket.png", 30, 50);
+
         player = FXGL.entityBuilder()
                 .at(400, 300)
                 .viewWithBBox(rocket)
@@ -65,7 +66,11 @@ public class App extends GameApplication {
 
     @Override
     protected void initUI() {
-
+        System.out.println(
+                getClass().getResource("/assets/textures/dude.png")
+        );
+        Texture rocket2 = FXGL.texture("rocket.png");
+        FXGL.addUINode(rocket2, 100, 100);
     }
 
     @Override

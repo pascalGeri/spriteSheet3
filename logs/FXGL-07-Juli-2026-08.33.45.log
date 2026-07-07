@@ -1,0 +1,102 @@
+08:33:42.180 [main                     ] DEBUG Logger               - Configured Logger
+08:33:42.189 [main                     ] DEBUG GameApplication      - Logging settings
+Title: Ein erstes SpriteSheet
+Version: 0.1
+Width: 800
+Height: 600
+Fullscreen: false
+Intro: false
+Profiling: false
+Single step:false
+App Mode: DEVELOPER
+Menu Key: ESCAPE
+Stage Style: DECORATED
+Scene Factory: class com.almasb.fxgl.app.scene.SceneFactory
+
+08:33:42.578 [JavaFX Application Thread] DEBUG FXGLApplication      - Initializing FXGL
+08:33:42.581 [JavaFX Application Thread] INFO  Engine               - FXGL-25 (05.02.2026 22.57) on WINDOWS (J:25.0.2 FX:25)
+08:33:42.581 [JavaFX Application Thread] DEBUG Engine               - JRE Vendor Name: Eclipse Adoptium
+08:33:42.582 [JavaFX Application Thread] DEBUG Engine               - Running on OS: Windows 10 version 10.0
+08:33:42.582 [JavaFX Application Thread] DEBUG Engine               - Architecture: amd64
+08:33:42.582 [JavaFX Application Thread] INFO  Engine               - Source code and latest versions at: https://github.com/AlmasB/FXGL
+08:33:42.582 [JavaFX Application Thread] INFO  Engine               -       Ask questions and discuss at: https://github.com/AlmasB/FXGL/discussions
+08:33:42.666 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Creating a JavaFX scene
+08:33:42.716 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Target settings size: 800.0 x 600.0
+08:33:42.716 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled scene size:    800.0 x 600.0
+08:33:42.717 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled ratio: (1.0, 1.0)
+08:33:42.717 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Set initial scene to FXGLStartupScene
+08:33:42.722 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Opening main window
+08:33:42.942 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Window border size: (16.0, 39.0)
+08:33:42.943 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled size: 800.0 x 600.0
+08:33:42.943 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scaled ratio: (1.0, 1.0)
+08:33:42.943 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Scene size: 800.0 x 600.0
+08:33:42.944 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Stage size: 816.0 x 639.0
+08:33:42.951 [FXGL Background Thread 1 ] DEBUG Engine               - Initializing environment variables
+08:33:43.002 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - User app class for loading assets: class btaahaus.spritesheet3.App
+08:33:43.003 [FXGL Background Thread 1 ] DEBUG GameApplicationServi - Applying CSS: fxgl_dark.css
+08:33:43.004 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:///C:/Users/Gerighausen/.m2/repository/com/github/almasb/fxgl/25/fxgl-25.jar!/fxglassets/ui/css/fxgl_dark.css
+08:33:43.051 [FXGL Background Thread 1 ] DEBUG GameApplicationServi - Initializing application scenes
+08:33:43.142 [FXGL Background Thread 1 ] DEBUG GameWorld            - Game world initialized
+08:33:43.188 [FXGL Background Thread 1 ] DEBUG PhysicsWorld         - Physics world initialized: appHeight=600, physics.ppm=50,0
+08:33:43.189 [FXGL Background Thread 1 ] DEBUG PhysicsWorld         - Using strategy: BRUTE_FORCE
+08:33:43.193 [FXGL Background Thread 1 ] DEBUG GameScene            - Game scene initialized: 800x600
+08:33:43.206 [FXGL Background Thread 1 ] DEBUG FXGL.DefaultMenu     - createMenuBodyGameMenu()
+08:33:43.222 [FXGL Background Thread 1 ] DEBUG FXGL.DefaultMenu     - createOptionsMenu()
+08:33:43.232 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:///C:/Users/Gerighausen/.m2/repository/com/github/almasb/fxgl/25/fxgl-25.jar!/fxglassets/textures/particles/smoke.png
+08:33:43.310 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:///C:/Users/Gerighausen/.m2/repository/com/github/almasb/fxgl/25/fxgl-25.jar!/fxglassets/textures/particles/trace_horizontal.png
+08:33:43.336 [FXGL Background Thread 1 ] DEBUG GameApplicationServi - Application scenes initialized
+08:33:43.348 [FXGL Background Thread 1 ] DEBUG SystemBundleService  - Loading FXGL system data
+08:33:43.352 [FXGL Background Thread 1 ] DEBUG FileSystemAccess     - Reading from: C:\Users\Gerighausen\Documents\NetBeansProjects\spriteSheet3\system\fxgl.bundle
+08:33:43.359 [FXGL Background Thread 1 ] DEBUG SystemBundleService  - Bundle FXGL: {}
+08:33:43.359 [FXGL Background Thread 1 ] DEBUG UpdaterService       - Checking for updates
+08:33:43.364 [FXGL Background Thread 1 ] DEBUG FXGLApplication      - Loading default localization
+08:33:43.364 [FXGL Background Thread 1 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:///C:/Users/Gerighausen/.m2/repository/com/github/almasb/fxgl/25/fxgl-25.jar!/fxglassets/languages/english.lang
+08:33:43.363 [FXGL Background Thread 4 ] DEBUG FXGLApplication      - Loading fonts
+08:33:43.366 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:///C:/Users/Gerighausen/.m2/repository/com/github/almasb/fxgl/25/fxgl-25.jar!/fxglassets/ui/fonts/VarelaRound-Regular.ttf
+08:33:43.376 [FXGL Background Thread 1 ] INFO  FXGLApplication      - FXGL initialization took: 0,425 sec
+08:33:43.385 [JavaFX Application Thread] DEBUG Input                - Registered new binding: action0 - W
+08:33:43.385 [JavaFX Application Thread] DEBUG Input                - Registered new binding: action1 - S
+08:33:43.386 [JavaFX Application Thread] DEBUG Input                - Registered new binding: action2 - A
+08:33:43.386 [JavaFX Application Thread] DEBUG Input                - Registered new binding: action3 - D
+08:33:43.386 [JavaFX Application Thread] DEBUG Input                - Registered new binding: action4 - Left
+08:33:43.387 [JavaFX Application Thread] DEBUG Input                - Registered new binding: action5 - Right
+08:33:43.387 [JavaFX Application Thread] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:///C:/Users/Gerighausen/.m2/repository/com/github/almasb/fxgl/25/fxgl-25.jar!/fxglassets/textures/fxgl_icon.png
+08:33:43.398 [JavaFX Application Thread] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:///C:/Users/Gerighausen/.m2/repository/com/github/almasb/fxgl/25/fxgl-25.jar!/fxglassets/textures/fxgl_default_cursor.png
+08:33:43.404 [JavaFX Application Thread] DEBUG Input                - Registered new binding: Screenshot - CTRL+8
+08:33:43.409 [JavaFX Application Thread] DEBUG Input                - Registered new binding: System info dump - CTRL+9
+08:33:43.409 [JavaFX Application Thread] DEBUG Input                - Registered new binding: Restart - CTRL+R
+08:33:43.411 [JavaFX Application Thread] DEBUG Input                - Registered new binding: Toggle Debug Camera - CTRL+7
+08:33:43.419 [JavaFX Application Thread] DEBUG LoopRunner           - Starting loop
+08:33:43.419 [JavaFX Application Thread] DEBUG LoopRunner           - Initializing JavaFX AnimationTimerLoop
+08:33:43.420 [JavaFX Application Thread] DEBUG GameApplicationServi - Starting new game
+08:33:43.421 [JavaFX Application Thread] DEBUG Input                - Clearing active input actions
+08:33:43.430 [JavaFX Application Thread] DEBUG GameApplicationServi - Removing overlay from FXGLStartupScene and adding to FXGLLoadingScene
+08:33:43.430 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - FXGLStartupScene -> FXGLLoadingScene
+08:33:43.430 [JavaFX Application Thread] DEBUG GameApplicationServi - Clearing previous game
+08:33:43.430 [JavaFX Application Thread] DEBUG GameScene            - Clearing game scene
+08:33:43.430 [JavaFX Application Thread] DEBUG GameWorld            - Clearing game world
+08:33:43.430 [JavaFX Application Thread] DEBUG PhysicsWorld         - Clearing physics world
+08:33:43.432 [FXGL Background Thread 1 ] DEBUG FXGLApplication      - Initializing game
+08:33:43.433 [FXGL Background Thread 1 ] WARN  FXGLAssetLoaderServi - Asset "/assets/textures/rocket.png" was not found!
+08:33:43.433 [FXGL Background Thread 1 ] WARN  FXGLAssetLoaderServi - Failed to load RESIZABLE_IMAGE
+08:33:43.483 [FXGL Background Thread 1 ] WARN  FXGLAssetLoaderServi - Asset "/assets/textures/dude.png" was not found!
+08:33:43.483 [FXGL Background Thread 1 ] WARN  FXGLAssetLoaderServi - Failed to load IMAGE
+08:33:43.485 [FXGL Background Thread 1 ] WARN  FXGLAssetLoaderServi - Asset "/assets/textures/dude.png" was not found!
+08:33:43.485 [FXGL Background Thread 1 ] WARN  FXGLAssetLoaderServi - Failed to load IMAGE
+08:33:43.489 [FXGL Background Thread 1 ] WARN  FXGLAssetLoaderServi - Asset "/assets/textures//rocket.png" was not found!
+08:33:43.489 [FXGL Background Thread 1 ] WARN  FXGLAssetLoaderServi - Failed to load IMAGE
+08:33:43.489 [FXGL Background Thread 1 ] INFO  FXGLApplication      - Game initialization took: 0,057 sec
+08:33:43.490 [JavaFX Application Thread] DEBUG Input                - Clearing active input actions
+08:33:43.497 [JavaFX Application Thread] DEBUG GameApplicationServi - Removing overlay from FXGLLoadingScene and adding to GameScene
+08:33:43.497 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - FXGLLoadingScene -> GameScene
+08:33:43.600 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:///C:/Users/Gerighausen/.m2/repository/com/github/almasb/fxgl/25/fxgl-25.jar!/fxglassets/ui/fonts/Abel-Regular.ttf
+08:33:43.610 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:///C:/Users/Gerighausen/.m2/repository/com/github/almasb/fxgl/25/fxgl-25.jar!/fxglassets/ui/fonts/TerminalLandMono-Regular.otf
+08:33:43.614 [FXGL Background Thread 4 ] DEBUG FXGLAssetLoaderServi - Loading from file system: jar:file:///C:/Users/Gerighausen/.m2/repository/com/github/almasb/fxgl/25/fxgl-25.jar!/fxglassets/ui/fonts/Courier-Prime.ttf
+08:33:43.636 [JavaFX Application Thread] DEBUG FXGLApplication      - Registering font factories with UI factory
+08:33:45.453 [JavaFX Application Thread] DEBUG FXGLApplication      - Exiting FXGL
+08:33:45.453 [JavaFX Application Thread] DEBUG LoopRunner           - Stopping loop
+08:33:45.454 [JavaFX Application Thread] DEBUG SystemBundleService  - Saving FXGL system data
+08:33:45.456 [JavaFX Application Thread] DEBUG FileSystemAccess     - Writing to: C:\Users\Gerighausen\Documents\NetBeansProjects\spriteSheet3\system\fxgl.bundle
+08:33:45.458 [JavaFX Application Thread] DEBUG Async                - Shutting down background threads
+08:33:45.458 [JavaFX Application Thread] DEBUG PrimaryStageWindow   - Closing main window
+08:33:45.467 [JavaFX Application Thread] DEBUG Logger               - Closing Logger
